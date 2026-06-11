@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>9 Dot Navigation</title>
+
+    <link rel="stylesheet" href="widget3.css">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.esm.js"></script>
+    <script nomodule src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.js"></script>
+
+</head>
+
+
+<body>
+
+
+    <div class="container">
+        <div class="menu">
+          <div class="navigation">
+            <span style="--i:0; --x:-1; --y:0">
+              <ion-icon name="videocam-outline"></ion-icon>
+            </span>
+            <span style="--i:1; --x:1; --y:0">
+              <ion-icon name="flame-outline"></ion-icon>
+            </span>
+            <span style="--i:2; --x:0; --y:-1">
+              <ion-icon name="bulb-outline"></ion-icon>
+            </span>
+            <span style="--i:3; --x:0; --y:1">
+              <ion-icon name="build-outline"></ion-icon>
+            </span>
+            <span style="--i:4; --x:-1; --y:1">
+              <ion-icon name="thermometer-outline"></ion-icon>
+            </span>
+            <span style="--i:5; --x:-1; --y:-1">
+              <ion-icon name="water-outline"></ion-icon>
+            </span>
+            <span style="--i:6; --x:1; --y:-1">
+              <ion-icon name="alarm-outline"></ion-icon>
+            </span>
+            <span style="--i:7; --x:1; --y:1">
+              <ion-icon name="radio-outline"></ion-icon>
+            </span>
+          </div>
+          <div class="close">
+            <ion-icon name="close-outline"></ion-icon>
+          </div>
+        </div>
+      </div>
+
+
+<script>
+    let navigation = document.querySelector('.navigation')
+    let close = document.querySelector('.close')
+
+    navigation.onclick = function(){
+        navigation.classList.add('active')
+    }
+
+    close.onclick = function() {
+        navigation.classList.remove('active')
+    }
+</script>
+
+
+
+</body>
+
+</html>

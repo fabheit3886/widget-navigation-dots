@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio Navigation</title>
+
+    <link rel="stylesheet" href="widget4.css">
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.esm.js"></script>
+    <script nomodule src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.js"></script>
+
+</head>
+
+<body>
+
+
+    <div class="container">
+
+
+        <div class="menu">
+
+
+            <div class="navigation">
+
+
+                <!-- Tema -->
+                <span style="--i:0; --x:-1; --y:-1" onclick="tema()">
+                    <ion-icon name="moon-outline"></ion-icon>
+                </span>
+
+
+                <!-- Contato -->
+                <span style="--i:1; --x:0; --y:-1" onclick="contato()">
+                    <ion-icon name="mail-outline"></ion-icon>
+                </span>
+
+
+                <!-- Sobre -->
+                <span style="--i:2; --x:1; --y:-1" onclick="sobre()">
+                    <ion-icon name="person-outline"></ion-icon>
+                </span>
+
+
+                <!-- Projetos -->
+                <span style="--i:3; --x:-1; --y:0" onclick="projetos()">
+                    <ion-icon name="folder-outline"></ion-icon>
+                </span>
+
+
+
+                <!-- Skills -->
+                <span style="--i:4; --x:1; --y:0" onclick="skills()">
+                    <ion-icon name="construct-outline"></ion-icon>
+                </span>
+
+
+
+                <!-- Experiencia -->
+                <span style="--i:5; --x:-1; --y:1" onclick="experiencia()">
+                    <ion-icon name="briefcase-outline"></ion-icon>
+                </span>
+
+
+
+                <!-- Curriculo -->
+                <span style="--i:6; --x:0; --y:1">
+                    <ion-icon name="document-text-outline"></ion-icon>
+                </span>
+
+
+
+                <!-- Github -->
+                <span style="--i:7; --x:1; --y:1">
+                    <ion-icon name="logo-github"></ion-icon>
+                </span>
+
+
+
+            </div>
+
+
+
+            <!-- centro -->
+
+            <div class="toggle">
+
+                <ion-icon name="code-slash-outline"></ion-icon>
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <script>
+        const menu = document.querySelector(".menu");
+        const navigation = document.querySelector(".navigation");
+
+
+        menu.addEventListener("mouseenter", () => {
+
+            navigation.classList.add("active");
+
+        });
+
+
+        menu.addEventListener("mouseleave", () => {
+
+            navigation.classList.remove("active");
+
+        });
+
+
+
+
+        // navegação
+
+        function projetos() {
+
+            document.querySelector("#projetos")
+                .scrollIntoView({
+                    behavior: "smooth"
+                });
+
+        }
+
+
+
+        function sobre() {
+
+            document.querySelector("#sobre")
+                .scrollIntoView({
+                    behavior: "smooth"
+                });
+
+        }
+
+
+
+        function contato() {
+
+            document.querySelector("#contato")
+                .scrollIntoView({
+                    behavior: "smooth"
+                });
+
+        }
+
+
+
+        function skills() {
+
+            document.querySelector("#skills")
+                .scrollIntoView({
+                    behavior: "smooth"
+                });
+
+        }
+
+
+
+        function experiencia() {
+            document.querySelector("#experiencia")
+                .scrollIntoView({
+                    behavior: "smooth"
+                });
+        }
+        function tema() {
+            document.body.classList.toggle("light");
+        }
+    </script>
+
+
+</body>
+
+</html>
